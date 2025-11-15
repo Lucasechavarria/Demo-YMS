@@ -1,0 +1,1 @@
+export { MuellesPage } from './MuellesPage';

@@ -1,0 +1,40 @@
+{
+  "url": "http://localhost:5173/configuracion",
+  "timestamp": "2025-11-14T23:36:12.174Z",
+  "logs": [
+    {
+      "type": "requestfailed",
+      "url": "http://localhost:5173/configuracion",
+      "status": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "type": "requestfailed",
+      "url": "http://localhost:5173/configuracion",
+      "status": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "type": "requestfailed",
+      "url": "http://localhost:5173/configuracion",
+      "status": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "type": "requestfailed",
+      "url": "http://localhost:5173/configuracion",
+      "status": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "type": "requestfailed",
+      "url": "http://localhost:5173/configuracion",
+      "status": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "type": "requestfailed",
+      "url": "http://localhost:5173/configuracion",
+      "status": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "type": "navigationError",
+      "message": "net::ERR_CONNECTION_REFUSED at http://localhost:5173/configuracion"
+    }
+  ]
+}

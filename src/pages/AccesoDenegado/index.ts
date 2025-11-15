@@ -1,0 +1,1 @@
+export { AccesoDenegadoPage } from './AccesoDenegadoPage';
