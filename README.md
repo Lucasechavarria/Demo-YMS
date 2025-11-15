@@ -75,4 +75,4 @@ src/
 
 ## 📄 Licencia
 
-Folkode Logistics © 2025
+Folkode © 2025
